@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Premium Dark Mode Fix */
+body {
+  background-color: #09090b;
+  color: #ededed;
+  margin: 0;
+}
+
+/* Custom Scrollbar for Sidebar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #27272a;
+  border-radius: 10px;
+}

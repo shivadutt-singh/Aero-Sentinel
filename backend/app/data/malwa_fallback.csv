@@ -1,0 +1,5 @@
+City,Lat,Lng,Temp_C,Wind_Kph,Thermal_Spots,Confidence,Satellite
+Indore,22.7196,75.8577,38.5,15.2,5,High (92%),VIIRS SNPP
+Ujjain,23.1793,75.7849,36.1,10.5,1,Low (40%),MODIS
+Dewas,22.9676,76.0534,35.5,8.2,0,None,N/A
+Ratlam,23.3315,75.0367,37.8,14.1,4,High (88%),VIIRS SNPP
