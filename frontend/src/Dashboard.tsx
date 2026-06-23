@@ -124,7 +124,7 @@ export default function Dashboard() {
 
     setTimeout(() => {
 
-      axios.get("http://127.0.0.1:8000/api/get-risk-map")
+      axios.get("https://aero-backend-n5o6.onrender.com/api/get-risk-map")
 
         .then((res) => { if (mounted) setZones(res.data); })
 
