@@ -88,7 +88,7 @@ async def gather_ground_truth(http_client: httpx.AsyncClient):
     """Hits the Node.js Microservice to get real LIVE INDIA telemetry data."""
     try:
         # PURE INDIA KA REAL-TIME DATA FETCH KAR RAHA HAI
-        url = "http://127.0.0.1:5000/api/telemetry/india"
+        url = "https://aero-microservice.onrender.com/api/telemetry/india"
         
         # Timeout thoda lamba rakha hai (15s) kyunki Node.js ab piche 6-7 APIs call kar raha hai 
         response = await http_client.get(url, timeout=15.0)
