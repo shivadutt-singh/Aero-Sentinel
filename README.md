@@ -41,7 +41,7 @@ graph TD
 ---
 
 ## 💻 Tech Stack & Engineering Details
-Our stack is chosen for rapid prototyping, robust API handling, and a premium, minimalist UI/UX experience.
+Our stack is choosen for rapid prototyping, robust API handling, and a premium, minimalist UI/UX experience.
 
 ### 1. Presentation Layer (Frontend)
 * **Framework:** React (Vite)
