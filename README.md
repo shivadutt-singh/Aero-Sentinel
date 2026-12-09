@@ -89,14 +89,3 @@ node server.js
 ```
 
 ---
-
-## 👨‍💻 Meet The Team
-
-| Name | Role | Responsibilities |
-| :--- | :--- | :--- |
-| **Shivadutt Singh** | Main / Team Lead | AI System Architecture, Full-Stack Vibe-Coding, Prompt Engineering. |
-| **Khushi Pancholi** | Product & UI | Presentation Design, Pitch Scripting, UI/UX conceptualization. |
-| **Koushal Sankhala** | Data Ops | Data Scavenging (NASA/IMD APIs), Historical Data Parsing. |
-| **Rudra Verma** | QA & Research | State Policy Research, Pre-emptive Action Logistics, Demo Testing, Backend Support. |
-
----
